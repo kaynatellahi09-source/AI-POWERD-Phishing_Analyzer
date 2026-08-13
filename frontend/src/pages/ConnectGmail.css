@@ -1,0 +1,259 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap');
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+body{
+    background:#05070b;
+    font-family:"Inter",sans-serif;
+    color: #e2e8f0;
+}
+
+/* ==========================
+        CONNECT PAGE
+========================== */
+
+.connect-page{
+    width:100%;
+    min-height: calc(100vh - 70px);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 35px 40px;
+    background: linear-gradient(rgba(5, 7, 11, 0.88), rgba(5, 7, 11, 0.92)), 
+                url('https://images.unsplash.com/photo-1550751827-4bd374c3f58b?q=80&w=2070&auto=format&fit=crop');
+    background-size: cover;
+    background-position: center;
+    background-attachment: fixed;
+}
+
+.connect-card{
+    width: 100%;
+    max-width: 580px;
+    background: linear-gradient(145deg, rgba(13, 19, 33, 0.92), rgba(8, 12, 22, 0.96));
+    backdrop-filter: blur(16px);
+    border: 1px solid rgba(255, 123, 0, 0.3);
+    border-top: 4px solid #ff7b00;
+    border-radius: 20px;
+    padding: 45px 40px;
+    box-shadow: 0 20px 40px rgba(0, 0, 0, 0.6);
+}
+
+.connect-card h1{
+    font-size: 28px;
+    font-weight: 800;
+    color: #ffffff;
+    margin-bottom: 10px;
+    letter-spacing: -0.5px;
+}
+
+.connect-card p{
+    color: #94a3b8;
+    font-size: 14px;
+    line-height: 1.6;
+    margin-bottom: 30px;
+}
+
+/* ==========================
+        INPUT GROUPS
+========================== */
+
+.input-group{
+    margin-bottom: 20px;
+    text-align: left;
+}
+
+.input-group label{
+    display: block;
+    font-size: 13px;
+    font-weight: 600;
+    color: #cbd5e1;
+    margin-bottom: 8px;
+    letter-spacing: 0.3px;
+}
+
+.input-group input{
+    width: 100%;
+    padding: 13px 18px;
+    border: 1px solid rgba(255, 123, 0, 0.25);
+    border-radius: 10px;
+    background: rgba(5, 7, 11, 0.8);
+    color: #ffffff;
+    font-size: 14px;
+    outline: none;
+    transition: all 0.3s ease;
+}
+
+.input-group input::placeholder{
+    color: #64748b;
+}
+
+.input-group input:focus{
+    border-color: #ff7b00;
+    box-shadow: 0 0 15px rgba(255, 123, 0, 0.25);
+}
+
+/* ==========================
+       BUTTONS
+========================== */
+
+.connect-btn,
+.fetch-btn{
+    width: 100%;
+    margin-top: 10px;
+    padding: 13px 20px;
+    background: linear-gradient(135deg, #ff7b00 0%, #e06d00 100%);
+    color: #05070b;
+    border: none;
+    border-radius: 10px;
+    font-size: 14px;
+    font-weight: 700;
+    cursor: pointer;
+    transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+    box-shadow: 0 4px 20px rgba(255, 123, 0, 0.3);
+}
+
+.connect-btn:hover,
+.fetch-btn:hover{
+    background: linear-gradient(135deg, #ff8c1a 0%, #ff7b00 100%);
+    transform: translateY(-2px);
+    box-shadow: 0 6px 25px rgba(255, 123, 0, 0.45);
+}
+
+.connect-btn:disabled,
+.fetch-btn:disabled{
+    opacity: 0.5;
+    cursor: not-allowed;
+    transform: none;
+    box-shadow: none;
+}
+
+/* ==========================
+       CONNECTED BOX
+========================== */
+
+.connected-box{
+    text-align: center;
+}
+
+.success-icon{
+    width: 60px;
+    height: 60px;
+    background: rgba(255, 123, 0, 0.15);
+    border: 1px solid rgba(255, 123, 0, 0.4);
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin: 0 auto 20px auto;
+    color: #ff7b00;
+    font-size: 26px;
+    box-shadow: 0 0 20px rgba(255, 123, 0, 0.2);
+}
+
+.connected-box h2{
+    font-size: 24px;
+    font-weight: 800;
+    color: #ffffff;
+    margin-bottom: 10px;
+}
+
+.connected-box p{
+    color: #94a3b8;
+    font-size: 14px;
+    line-height: 1.6;
+    margin-bottom: 20px;
+}
+
+.account-box{
+    background: rgba(5, 7, 11, 0.6);
+    border: 1px solid rgba(255, 255, 255, 0.06);
+    border-radius: 10px;
+    padding: 14px 18px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 20px;
+}
+
+.account-box strong{
+    color: #94a3b8;
+    font-size: 13px;
+}
+
+.account-box span{
+    color: #ff7b00;
+    font-weight: 600;
+    font-size: 14px;
+}
+
+.connected-info{
+    background: rgba(255, 123, 0, 0.04);
+    border: 1px dashed rgba(255, 123, 0, 0.25);
+    border-radius: 10px;
+    padding: 15px;
+    margin-bottom: 25px;
+}
+
+.next-step{
+    color: #94a3b8;
+    font-size: 13px;
+    line-height: 1.6;
+    margin-bottom: 0 !important;
+}
+
+.next-step strong{
+    color: #ff7b00;
+}
+
+.button-group{
+    display: flex;
+    gap: 15px;
+}
+
+.button-group button{
+    margin-top: 0;
+}
+
+.disconnect-btn{
+    flex: 1;
+    padding: 13px 20px;
+    background: rgba(239, 68, 68, 0.1);
+    color: #ef4444;
+    border: 1px solid rgba(239, 68, 68, 0.3);
+    border-radius: 10px;
+    font-size: 14px;
+    font-weight: 700;
+    cursor: pointer;
+    transition: all 0.3s ease;
+}
+
+.disconnect-btn:hover{
+    background: rgba(239, 68, 68, 0.2);
+    transform: translateY(-2px);
+}
+
+.disconnect-btn:disabled{
+    opacity: 0.5;
+    cursor: not-allowed;
+    transform: none;
+}
+
+/* ==========================
+       RESPONSIVE
+========================== */
+
+@media(max-width: 600px){
+    .connect-page{
+        padding: 20px 15px;
+    }
+    .connect-card{
+        padding: 30px 20px;
+    }
+    .button-group{
+        flex-direction: column;
+    }
+}

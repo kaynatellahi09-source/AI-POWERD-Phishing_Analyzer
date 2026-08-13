@@ -1,0 +1,39 @@
+.app-layout{
+
+    display:flex;
+
+    min-height:100vh;
+
+    background:#FBF7F0;
+
+}
+
+.page-content{
+
+    flex:1;
+
+    margin-left:220px;   /* Same width as sidebar */
+
+    width:calc(100% - 220px);
+
+    padding:40px;
+
+    overflow-x:hidden;
+
+}
+
+/* Tablet */
+
+@media(max-width:900px){
+
+    .page-content{
+
+        margin-left:80px;
+
+        width:calc(100% - 80px);
+
+        padding:25px;
+
+    }
+
+}

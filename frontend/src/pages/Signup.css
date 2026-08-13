@@ -1,0 +1,344 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap');
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:"Inter", sans-serif;
+}
+
+body{
+    background:#05070b;
+    color: #e2e8f0;
+}
+
+/* ==========================
+        PAGE
+========================== */
+
+.signup-page{
+    min-height:100vh;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    padding:30px;
+    background: linear-gradient(135deg, #05070b 0%, #0b1321 100%);
+    position: relative;
+    overflow: hidden;
+}
+
+.signup-page::before {
+    content: '';
+    position: absolute;
+    width: 500px;
+    height: 500px;
+    background: radial-gradient(circle, rgba(255, 123, 0, 0.08) 0%, transparent 70%);
+    top: -100px;
+    right: -100px;
+    z-index: 0;
+}
+
+/* ==========================
+        CARD
+========================== */
+
+.signup-card{
+    width:520px;
+    max-width:100%;
+    background: rgba(13, 19, 33, 0.85);
+    backdrop-filter: blur(12px);
+    border: 1px solid rgba(255, 123, 0, 0.25);
+    border-top: 4px solid #ff7b00;
+    border-radius:20px;
+    padding:40px;
+    box-shadow: 0 20px 40px rgba(0, 0, 0, 0.5);
+    position: relative;
+    z-index: 1;
+}
+
+.signup-card h1{
+    font-family:"Inter", sans-serif;
+    font-weight: 800;
+    font-size:40px;
+    color:#ffffff;
+    text-align:center;
+    margin-bottom:8px;
+    letter-spacing: -0.5px;
+}
+
+.signup-card>p{
+    text-align:center;
+    color:#94a3b8;
+    font-size:15px;
+    margin-bottom:28px;
+}
+
+/* ==========================
+     INPUT GROUP
+========================== */
+
+.signup-card .input-group{
+    position:relative;
+    width:100%;
+    margin-bottom:14px;
+}
+
+.signup-card .input-group input{
+    width:100%;
+    height:52px;
+    border: 1.5px solid rgba(255, 255, 255, 0.1);
+    border-radius:12px;
+    outline:none;
+    background: rgba(5, 7, 11, 0.6);
+    color:#ffffff;
+    font-size:15px;
+    padding:0 50px;
+    transition: all 0.25s ease;
+}
+
+.signup-card .input-group input::placeholder{
+    color:#64748b;
+}
+
+.signup-card .input-group input:focus{
+    border-color:#ff7b00;
+    box-shadow: 0 0 0 3px rgba(255, 123, 0, 0.15);
+    background: rgba(5, 7, 11, 0.9);
+}
+
+/* ==========================
+        LEFT ICON
+========================== */
+
+.signup-card .left-icon{
+    position:absolute;
+    left:18px;
+    top:50%;
+    transform:translateY(-50%);
+    color:#ff7b00;
+    font-size:16px;
+    pointer-events:none;
+}
+
+/* ==========================
+     PASSWORD TOGGLE
+========================== */
+
+.signup-card .toggle-password{
+    position:absolute;
+    right:18px;
+    top:50%;
+    transform:translateY(-50%);
+    width:24px;
+    height:24px;
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    cursor:pointer;
+}
+
+.signup-card .eye-icon{
+    color:#64748b;
+    font-size:16px;
+    transition: color 0.25s ease;
+}
+
+.signup-card .eye-icon:hover{
+    color:#ff7b00;
+}
+
+/* ==========================
+        BUTTON
+========================== */
+
+.signup-card button{
+    width:100%;
+    height:52px;
+    margin-top:10px;
+    border:none;
+    border-radius:12px;
+    background:#ff7b00;
+    color:#05070b;
+    font-size:16px;
+    font-weight:700;
+    cursor:pointer;
+    transition: all 0.3s ease;
+    box-shadow: 0 4px 15px rgba(255, 123, 0, 0.3);
+}
+
+.signup-card button:hover{
+    background:#ff8c1a;
+    transform:translateY(-2px);
+    box-shadow: 0 6px 20px rgba(255, 123, 0, 0.4);
+}
+
+.signup-card button:active{
+    transform:scale(.98);
+}
+
+.signup-card button:disabled{
+    opacity:.6;
+    cursor:not-allowed;
+    transform:none;
+    box-shadow:none;
+}
+
+/* ==========================
+     ERROR / SUCCESS
+========================== */
+
+.signup-card .error-text{
+    color:#ff4d4d;
+    font-size:12px;
+    font-weight:500;
+    margin:-2px 0 10px 4px;
+    animation:fadeIn .25s ease;
+}
+
+.signup-card .success-text{
+    color:#2ecc71;
+    font-size:12px;
+    font-weight:500;
+    margin:-2px 0 10px 4px;
+    animation:fadeIn .25s ease;
+}
+
+/* ==========================
+  PASSWORD CHECKLIST
+========================== */
+
+.signup-card .password-checklist{
+    background: rgba(5, 7, 11, 0.7);
+    border: 1px solid rgba(255, 255, 255, 0.08);
+    border-radius:10px;
+    padding:12px 14px;
+    margin:0 0 14px;
+}
+
+.signup-card .password-checklist p{
+    display:flex;
+    align-items:center;
+    gap:8px;
+    font-size:12px;
+    margin:5px 0;
+    transition: color 0.25s ease;
+}
+
+.signup-card .valid{
+    color:#2ecc71;
+    font-weight:600;
+}
+
+.signup-card .invalid{
+    color:#64748b;
+}
+
+/* ==========================
+     INPUT STATES
+========================== */
+
+.signup-card .input-group input.error{
+    border-color:#ff4d4d;
+}
+
+.signup-card .input-group input.success{
+    border-color:#2ecc71;
+}
+
+/* ==========================
+     BOTTOM TEXT
+========================== */
+
+.signup-card .bottom-text{
+    margin-top:24px;
+    text-align:center;
+    font-size:14px;
+    color:#94a3b8;
+}
+
+.signup-card .bottom-text a{
+    color:#ff7b00;
+    text-decoration:none;
+    font-weight:700;
+    transition: color 0.25s ease;
+}
+
+.signup-card .bottom-text a:hover{
+    text-decoration:underline;
+    color:#ff9433;
+}
+
+/* ==========================
+     HELPER TEXT
+========================== */
+
+.signup-card .helper-text{
+    font-size:12px;
+    color:#94a3b8;
+    line-height:1.5;
+    margin:-2px 0 10px 4px;
+}
+
+.signup-card .helper-text strong{
+    color:#ff7b00;
+    font-weight:600;
+}
+
+/* ==========================
+  PASSWORD SCROLLBAR
+========================== */
+
+.signup-card .password-checklist::-webkit-scrollbar{
+    width:5px;
+}
+
+.signup-card .password-checklist::-webkit-scrollbar-thumb{
+    background: rgba(255, 123, 0, 0.3);
+    border-radius:10px;
+}
+
+/* ==========================
+      ANIMATION
+========================== */
+
+@keyframes fadeIn{
+    from{
+        opacity:0;
+        transform:translateY(-4px);
+    }
+    to{
+        opacity:1;
+        transform:translateY(0);
+    }
+}
+
+/* ==========================
+   SMOOTH TRANSITIONS
+========================== */
+
+.signup-card input,
+.signup-card button,
+.signup-card .left-icon,
+.signup-card .eye-icon,
+.signup-card .error-text,
+.signup-card .success-text,
+.signup-card .password-checklist,
+.signup-card .bottom-text a{
+    transition: all 0.25s ease;
+}
+
+/* ==========================
+      RESPONSIVE
+========================== */
+
+@media (max-width:768px){
+    .signup-page{
+        padding:20px;
+    }
+    .signup-card{
+        padding:30px 24px;
+    }
+    .signup-card h1{
+        font-size:34px;
+    }
+}

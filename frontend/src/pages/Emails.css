@@ -1,0 +1,282 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap');
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+body{
+    background:#05070b;
+    font-family:"Inter",sans-serif;
+    color: #e2e8f0;
+}
+
+/* ==========================
+        PAGE
+========================== */
+
+.emails-page{
+    width:100%;
+    max-width:100%;
+    padding: 35px 40px;
+    background: linear-gradient(rgba(5, 7, 11, 0.88), rgba(5, 7, 11, 0.92)), 
+                url('https://images.unsplash.com/photo-1550751827-4bd374c3f58b?q=80&w=2070&auto=format&fit=crop');
+    background-size: cover;
+    background-position: center;
+    background-attachment: fixed;
+    min-height: 100vh;
+}
+
+/* ==========================
+        HEADER
+========================== */
+
+.emails-header{
+    margin-bottom:28px;
+    border-bottom: 1px solid rgba(255, 255, 255, 0.08);
+    padding-bottom: 18px;
+}
+
+.emails-header h1{
+    font-family:"Inter",sans-serif;
+    font-size:32px;
+    color:#ffffff;
+    font-weight:800;
+    margin-bottom:6px;
+    letter-spacing: -0.5px;
+}
+
+.emails-header p{
+    color:#94a3b8;
+    font-size:14px;
+}
+
+/* ==========================
+        TOOLBAR
+========================== */
+
+.toolbar{
+    display:flex;
+    gap:16px;
+    align-items:center;
+    margin-bottom:25px;
+    flex-wrap:wrap;
+}
+
+.toolbar input{
+    flex:1;
+    min-width:300px;
+    padding:13px 18px;
+    border:1px solid rgba(255, 123, 0, 0.25);
+    border-radius:10px;
+    background: linear-gradient(145deg, rgba(13, 19, 33, 0.9), rgba(8, 12, 22, 0.95));
+    backdrop-filter: blur(16px);
+    color: #ffffff;
+    font-size:14px;
+    outline:none;
+    transition: all 0.3s ease;
+    box-shadow: 0 4px 20px rgba(0, 0, 0, 0.3);
+}
+
+.toolbar input::placeholder{
+    color: #64748b;
+}
+
+.toolbar input:focus{
+    border-color:#ff7b00;
+    box-shadow: 0 0 15px rgba(255, 123, 0, 0.25);
+}
+
+.toolbar select{
+    padding:13px 18px;
+    border:1px solid rgba(255, 123, 0, 0.25);
+    border-radius:10px;
+    background: linear-gradient(145deg, rgba(13, 19, 33, 0.9), rgba(8, 12, 22, 0.95));
+    backdrop-filter: blur(16px);
+    color: #e2e8f0;
+    font-size:14px;
+    cursor:pointer;
+    outline:none;
+    transition: all 0.3s ease;
+    box-shadow: 0 4px 20px rgba(0, 0, 0, 0.3);
+}
+
+.toolbar select option {
+    background: #0d1321;
+    color: #e2e8f0;
+}
+
+.toolbar select:focus{
+    border-color:#ff7b00;
+    box-shadow: 0 0 15px rgba(255, 123, 0, 0.25);
+}
+
+/* ==========================
+      TABLE
+========================== */
+
+.table-wrapper{
+    width:100%;
+    overflow-x:auto;
+    background: linear-gradient(145deg, rgba(13, 19, 33, 0.9), rgba(8, 12, 22, 0.95));
+    backdrop-filter: blur(16px);
+    border: 1px solid rgba(255, 123, 0, 0.25);
+    border-radius: 16px;
+    padding: 10px;
+    box-shadow: 0 15px 35px rgba(0, 0, 0, 0.4);
+}
+
+/* ==========================
+      EMPTY STATE
+========================== */
+
+.empty-state{
+    background: linear-gradient(145deg, rgba(13, 19, 33, 0.92), rgba(8, 12, 22, 0.96));
+    backdrop-filter: blur(16px);
+    border: 1px dashed rgba(255, 123, 0, 0.4);
+    border-radius: 20px;
+    padding: 70px 40px;
+    text-align:center;
+    margin-top:30px;
+    box-shadow: 0 20px 40px rgba(0, 0, 0, 0.5);
+    animation:fadeIn .4s ease;
+}
+
+.empty-state h2{
+    font-family:"Inter",sans-serif;
+    color:#ffffff;
+    font-size:28px;
+    font-weight: 800;
+    margin-bottom:15px;
+    letter-spacing: -0.5px;
+}
+
+.empty-state p{
+    color:#94a3b8;
+    font-size:15px;
+    line-height:1.7;
+    max-width:550px;
+    margin:auto;
+}
+
+/* ==========================
+      ANIMATIONS
+========================== */
+
+@keyframes fadeIn{
+    from{
+        opacity:0;
+        transform:translateY(20px);
+    }
+    to{
+        opacity:1;
+        transform:translateY(0);
+    }
+}
+
+/* ==========================
+      BUTTONS
+========================== */
+
+.connect-btn,
+.fetch-btn{
+    margin-top:25px;
+    padding:13px 28px;
+    min-width:200px;
+    background: linear-gradient(135deg, #ff7b00 0%, #e06d00 100%);
+    color:#05070b;
+    border:none;
+    border-radius:10px;
+    font-size:14px;
+    font-weight:700;
+    cursor:pointer;
+    transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+    box-shadow: 0 4px 20px rgba(255, 123, 0, 0.3);
+}
+
+.connect-btn:hover,
+.fetch-btn:hover{
+    background: linear-gradient(135deg, #ff8c1a 0%, #ff7b00 100%);
+    transform:translateY(-2px);
+    box-shadow: 0 6px 25px rgba(255, 123, 0, 0.45);
+}
+
+.connect-btn:active,
+.fetch-btn:active{
+    transform:scale(.98);
+}
+
+.fetch-btn:disabled{
+    opacity:.5;
+    cursor:not-allowed;
+    transform:none;
+    box-shadow:none;
+}
+
+.header-top{
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    gap:20px;
+    margin-bottom:20px;
+}
+
+/* ==========================
+      RESPONSIVE
+========================== */
+
+@media(max-width:900px){
+    .emails-page{
+        padding:20px;
+    }
+
+    .toolbar{
+        flex-direction:column;
+        align-items:stretch;
+    }
+
+    .toolbar input{
+        min-width:100%;
+    }
+
+    .toolbar select{
+        width:100%;
+    }
+
+    .emails-header h1{
+        font-size:26px;
+    }
+
+    .empty-state{
+        padding:40px 20px;
+    }
+
+    .empty-state h2{
+        font-size:24px;
+    }
+}
+
+@media(max-width:600px){
+    .emails-page{
+        padding:15px;
+    }
+
+    .emails-header h1{
+        font-size:24px;
+    }
+
+    .emails-header p{
+        font-size:13px;
+    }
+
+    .toolbar{
+        gap:12px;
+    }
+
+    .toolbar input,
+    .toolbar select{
+        font-size:14px;
+        padding:12px 15px;
+    }
+}

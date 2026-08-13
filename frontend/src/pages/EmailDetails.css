@@ -1,0 +1,208 @@
+@import url('https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500;600;700&family=Public+Sans:wght@300;400;500;600;700;800&display=swap');
+
+body {
+    background: #0A0E13;
+    font-family: "Public Sans", sans-serif;
+    color: #E9EEF2;
+}
+
+.details-page {
+    width: 100%;
+    max-width: 1280px;
+    margin: 0 auto;
+    padding: 30px 20px;
+}
+
+.loading {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    font-size: 22px;
+    color: #ff7b00;
+    font-family: "IBM Plex Mono", monospace;
+}
+
+.details-page h1 {
+    font-family: "Public Sans", sans-serif;
+    font-size: 42px;
+    font-weight: 800;
+    color: #ffffff;
+    margin-bottom: 35px;
+    letter-spacing: -0.02em;
+}
+
+.section {
+    background: #10161D;
+    border: 1px solid #223038;
+    border-radius: 16px;
+    padding: 28px;
+    margin-bottom: 25px;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.4);
+    transition: border-color 0.25s ease;
+}
+
+.section:hover {
+    border-color: rgba(255, 123, 0, 0.4);
+}
+
+.section h2 {
+    font-family: "Public Sans", sans-serif;
+    color: #ffffff;
+    font-size: 24px;
+    font-weight: 700;
+    margin-bottom: 20px;
+}
+
+.info-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 25px;
+}
+
+.info-grid label {
+    display: block;
+    font-size: 13px;
+    color: #7C8B96;
+    margin-bottom: 8px;
+    text-transform: uppercase;
+    font-family: "IBM Plex Mono", monospace;
+    letter-spacing: 0.02em;
+}
+
+.info-grid p {
+    color: #E9EEF2;
+    line-height: 1.7;
+}
+
+.stats-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 20px;
+    margin-bottom: 25px;
+}
+
+.stat-card {
+    background: #10161D;
+    border: 1px solid #223038;
+    border-radius: 16px;
+    padding: 28px;
+    text-align: center;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.4);
+}
+
+.stat-card h3 {
+    color: #7C8B96;
+    font-size: 14px;
+    margin-bottom: 15px;
+    font-weight: 600;
+}
+
+.stat-card h2 {
+    font-size: 38px;
+    font-weight: 800;
+    color: #ff7b00;
+    font-family: "IBM Plex Mono", monospace;
+}
+
+.risk-badge {
+    display: inline-block;
+    padding: 8px 16px;
+    border-radius: 30px;
+    color: white;
+    font-weight: 700;
+    font-size: 13px;
+    font-family: "IBM Plex Mono", monospace;
+}
+
+.Safe { background: #10b981; }
+.SlightlySuspicious { background: #34d399; color: #0a0e13; }
+.LowRisk { background: #fbbf24; color: #0a0e13; }
+.ModeratelySuspicious { background: #f59e0b; }
+.Suspicious { background: #ff7b00; }
+.HighRisk { background: #ff4500; }
+.Critical { background: #ef4444; }
+
+.tags {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 12px;
+    margin-top: 15px;
+}
+
+.tag {
+    background: rgba(255, 123, 0, 0.1);
+    border: 1px solid rgba(255, 123, 0, 0.3);
+    color: #ffb074;
+    padding: 8px 14px;
+    border-radius: 20px;
+    font-size: 13px;
+    font-weight: 600;
+    font-family: "IBM Plex Mono", monospace;
+}
+
+.paragraph {
+    line-height: 1.9;
+    color: #94a3b8;
+}
+
+.recommendation {
+    background: #10161D;
+    border: 1px solid #223038;
+    border-left: 6px solid #ff7b00;
+    border-radius: 16px;
+    padding: 28px;
+    margin-bottom: 25px;
+}
+
+.recommendation h2 {
+    font-family: "Public Sans", sans-serif;
+    color: #ffffff;
+    font-size: 22px;
+    font-weight: 700;
+    margin-bottom: 15px;
+}
+
+.recommendation p {
+    color: #94a3b8;
+    line-height: 1.8;
+}
+
+.email-body {
+    background: #0a0e13;
+    border: 1px solid #223038;
+    border-radius: 12px;
+    padding: 22px;
+    white-space: pre-wrap;
+    max-height: 420px;
+    overflow-y: auto;
+    line-height: 1.8;
+    color: #e2e8f0;
+    font-family: "IBM Plex Mono", monospace;
+    font-size: 13.5px;
+}
+
+@media(max-width: 900px){
+    .details-page {
+        padding: 15px;
+    }
+
+    .info-grid,
+    .stats-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .details-page h1 {
+        font-size: 36px;
+    }
+}
+
+@media(max-width: 600px){
+    .details-page {
+        padding: 10px;
+    }
+
+    .details-page h1 {
+        font-size: 30px;
+    }
+}

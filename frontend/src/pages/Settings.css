@@ -1,0 +1,186 @@
+@import url('https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500;600;700&family=Public+Sans:wght@300;400;500;600;700;800&display=swap');
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background: #0A0E13;
+    font-family: "Public Sans", sans-serif;
+    color: #E9EEF2;
+    overflow-x: hidden;
+}
+
+/* ===========================
+    SETTINGS PAGE LAYOUT
+=========================== */
+
+.settings-page {
+    position: relative;
+    min-height: calc(100vh - 80px);
+    display: flex;
+    flex-direction: column;
+    padding: 40px 20px 80px 20px;
+}
+
+.settings-content {
+    max-width: 800px;
+    width: 100%;
+    margin: 0 auto;
+    display: flex;
+    flex-direction: column;
+    gap: 24px;
+}
+
+.settings-header {
+    margin-bottom: 10px;
+}
+
+.settings-header h1 {
+    font-family: "Public Sans", sans-serif;
+    font-size: 32px;
+    font-weight: 800;
+    color: #ffffff;
+    letter-spacing: -0.02em;
+    margin-bottom: 8px;
+}
+
+.settings-header p {
+    font-size: 15px;
+    color: #7C8B96;
+}
+
+/* ===========================
+    SETTINGS CARDS
+=========================== */
+
+.settings-card {
+    background: #10161D;
+    border: 1px solid #223038;
+    border-radius: 16px;
+    padding: 28px 32px;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.3);
+    transition: border-color 0.25s ease;
+}
+
+.settings-card:hover {
+    border-color: rgba(255, 123, 0, 0.4);
+}
+
+.settings-card h2 {
+    font-size: 18.5px;
+    font-weight: 700;
+    color: #ffffff;
+    margin-bottom: 20px;
+    font-family: "IBM Plex Mono", monospace;
+    letter-spacing: -0.01em;
+}
+
+.settings-card p {
+    font-size: 14.5px;
+    color: #7C8B96;
+    line-height: 1.65;
+}
+
+/* ===========================
+    SETTING ROWS & CONTROLS
+=========================== */
+
+.setting-row {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 14px 0;
+    border-bottom: 1px solid rgba(255, 255, 255, 0.05);
+}
+
+.setting-row:last-of-type {
+    border-bottom: none;
+    margin-bottom: 20px;
+}
+
+.setting-row span {
+    font-size: 14.5px;
+    color: #94a3b8;
+}
+
+.setting-row strong {
+    font-size: 14.5px;
+    color: #ffffff;
+    font-family: "IBM Plex Mono", monospace;
+}
+
+/* Select Dropdown Styling */
+.setting-row select {
+    background: #0A0E13;
+    border: 1px solid #223038;
+    border-radius: 8px;
+    padding: 10px 16px;
+    color: #ffffff;
+    font-family: "Public Sans", sans-serif;
+    font-size: 14px;
+    outline: none;
+    cursor: pointer;
+    transition: all 0.2s ease;
+}
+
+.setting-row select:focus {
+    border-color: #ff7b00;
+    box-shadow: 0 0 0 3px rgba(255, 123, 0, 0.15);
+}
+
+/* ===========================
+    ACTION BUTTONS
+=========================== */
+
+.save-btn {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    background: linear-gradient(135deg, #ff7b00, #ff4500);
+    color: #ffffff;
+    border: none;
+    padding: 12px 26px;
+    border-radius: 10px;
+    font-size: 15px;
+    font-weight: 700;
+    font-family: "Public Sans", sans-serif;
+    cursor: pointer;
+    box-shadow: 0 4px 18px rgba(255, 123, 0, 0.35);
+    transition: all 0.3s ease;
+}
+
+.save-btn:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 6px 22px rgba(255, 123, 0, 0.55);
+}
+
+/* ===========================
+    RESPONSIVE DESIGN
+=========================== */
+
+@media (max-width: 768px) {
+    .settings-page {
+        padding: 20px 15px 60px 15px;
+    }
+
+    .settings-card {
+        padding: 20px;
+    }
+
+    .setting-row {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 8px;
+    }
+
+    .setting-row select {
+        width: 100%;
+    }
+
+    .save-btn {
+        width: 100%;
+    }
+}

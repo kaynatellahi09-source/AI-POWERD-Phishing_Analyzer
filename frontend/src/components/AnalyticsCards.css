@@ -1,0 +1,51 @@
+.analytics-cards {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 20px;
+    margin-bottom: 30px;
+    width: 100%;
+}
+
+.analytics-card {
+    background: #10161D;
+    border: 1px solid #223038;
+    border-radius: 16px;
+    padding: 24px;
+    text-align: left;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.3);
+    transition: border-color 0.25s ease;
+}
+
+.analytics-card:hover {
+    border-color: rgba(255, 123, 0, 0.4);
+}
+
+.analytics-card h3 {
+    font-size: 13.5px;
+    font-weight: 600;
+    color: #7C8B96;
+    margin-bottom: 10px;
+    font-family: "IBM Plex Mono", monospace;
+    text-transform: uppercase;
+    letter-spacing: 0.02em;
+}
+
+.analytics-card h2 {
+    font-size: 32px;
+    font-weight: 800;
+    color: #ffffff;
+    font-family: "IBM Plex Mono", monospace;
+    letter-spacing: -0.02em;
+}
+
+@media (max-width: 1024px) {
+    .analytics-cards {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+@media (max-width: 600px) {
+    .analytics-cards {
+        grid-template-columns: 1fr;
+    }
+}

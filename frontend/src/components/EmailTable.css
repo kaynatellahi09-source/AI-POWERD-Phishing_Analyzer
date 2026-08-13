@@ -1,0 +1,242 @@
+@import url('https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500;600;700&family=Public+Sans:wght@300;400;500;600;700;800&display=swap');
+
+/* ==========================
+        TABLE WRAPPER
+========================== */
+
+.email-table{
+    width: 100%;
+    overflow-x: auto;
+    background: #10161D;
+    border: 1px solid #223038;
+    border-radius: 16px;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.4);
+}
+
+/* ==========================
+        TABLE
+========================== */
+
+table{
+    width: 100%;
+    min-width: 1200px;
+    border-collapse: collapse;
+}
+
+thead{
+    background: #151D25;
+    border-bottom: 1px solid #223038;
+}
+
+thead th{
+    color: #ffffff;
+    padding: 18px;
+    font-size: 14px;
+    font-weight: 700;
+    text-align: left;
+    white-space: nowrap;
+    font-family: "IBM Plex Mono", monospace;
+    letter-spacing: 0.02em;
+}
+
+tbody tr{
+    border-bottom: 1px solid #223038;
+    transition: .25s;
+}
+
+tbody tr:hover{
+    background: #151D25;
+}
+
+tbody td{
+    padding: 18px;
+    font-size: 14px;
+    color: #cbd5e1;
+    vertical-align: middle;
+    font-family: "Public Sans", sans-serif;
+}
+
+/* ==========================
+        SENDER
+========================== */
+
+.sender{
+    min-width: 250px;
+    word-break: break-word;
+    color: #ffffff;
+    font-weight: 500;
+}
+
+/* ==========================
+        SUBJECT
+========================== */
+
+.subject{
+    min-width: 320px;
+    max-width: 320px;
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+}
+
+/* ==========================
+        RISK
+========================== */
+
+.risk-badge{
+    display: inline-block;
+    padding: 6px 14px;
+    border-radius: 30px;
+    font-size: 12.5px;
+    font-weight: 700;
+    color: white;
+    white-space: nowrap;
+    font-family: "IBM Plex Mono", monospace;
+}
+
+.Safe{
+    background: #10b981;
+}
+
+.SlightlySuspicious{
+    background: #34d399;
+    color: #0a0e13;
+}
+
+.LowRisk{
+    background: #fbbf24;
+    color: #0a0e13;
+}
+
+.ModeratelySuspicious{
+    background: #f59e0b;
+}
+
+.Suspicious{
+    background: #ff7b00;
+}
+
+.HighRisk{
+    background: #ff4500;
+}
+
+.Critical{
+    background: #ef4444;
+}
+
+/* ==========================
+        CONFIDENCE
+========================== */
+
+.confidence{
+    min-width: 110px;
+    white-space: nowrap;
+    font-family: "IBM Plex Mono", monospace;
+}
+
+/* ==========================
+        DATE
+========================== */
+
+.date{
+    min-width: 120px;
+    white-space: nowrap;
+    color: #94a3b8;
+}
+
+/* ==========================
+        ACTION
+========================== */
+
+.action{
+    min-width: 120px;
+}
+
+.view-btn{
+    display: inline-flex;
+    justify-content: center;
+    align-items: center;
+    min-width: 70px;
+    padding: 9px 16px;
+    background: linear-gradient(135deg, #ff7b00, #ff4500);
+    color: white;
+    text-decoration: none;
+    border-radius: 8px;
+    font-size: 13.5px;
+    font-weight: 700;
+    transition: all 0.3s ease;
+    box-shadow: 0 4px 15px rgba(255, 123, 0, 0.3);
+}
+
+.view-btn:hover{
+    transform: translateY(-1px);
+    box-shadow: 0 6px 20px rgba(255, 123, 0, 0.5);
+}
+
+/* ==========================
+      EMPTY STATE
+========================== */
+
+.empty-table{
+    background: #10161D;
+    border: 1px dashed #223038;
+    border-radius: 16px;
+    padding: 80px 30px;
+    text-align: center;
+}
+
+.empty-table h2{
+    font-family: "Public Sans", sans-serif;
+    font-size: 26px;
+    font-weight: 700;
+    color: #ffffff;
+    margin-bottom: 10px;
+}
+
+.empty-table p{
+    color: #7C8B96;
+    font-size: 15px;
+}
+
+/* ==========================
+      SCROLLBAR
+========================== */
+
+.email-table::-webkit-scrollbar{
+    height: 8px;
+}
+
+.email-table::-webkit-scrollbar-track{
+    background: #0A0E13;
+}
+
+.email-table::-webkit-scrollbar-thumb{
+    background: #223038;
+    border-radius: 10px;
+}
+
+.email-table::-webkit-scrollbar-thumb:hover{
+    background: #ff7b00;
+}
+
+/* ==========================
+      RESPONSIVE
+========================== */
+
+@media(max-width:1200px){
+    table{
+        min-width: 1100px;
+    }
+}
+
+@media(max-width:900px){
+    table{
+        min-width: 950px;
+    }
+}
+
+@media(max-width:600px){
+    table{
+        min-width: 850px;
+    }
+}

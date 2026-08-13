@@ -1,0 +1,148 @@
+.recent-emails{
+
+    background:#FFF9F0;
+
+    border:2px solid #0B4D43;
+
+    border-radius:18px;
+
+    padding:25px;
+
+    box-shadow:0 8px 18px rgba(0,0,0,.05);
+
+    height:100%;
+}
+
+.recent-header{
+
+    display:flex;
+
+    justify-content:space-between;
+
+    align-items:center;
+
+    margin-bottom:25px;
+}
+
+.recent-header h2{
+
+    font-size:24px;
+
+    color:#0B4D43;
+
+    font-family:"Cormorant Garamond",serif;
+}
+
+.recent-header a{
+
+    text-decoration:none;
+
+    color:#0B4D43;
+
+    font-weight:600;
+}
+
+.recent-email-card{
+
+    display:flex;
+
+    justify-content:space-between;
+
+    align-items:center;
+
+    padding:16px 0;
+
+    border-bottom:1px solid #E5DED2;
+}
+
+.recent-email-card:last-child{
+
+    border-bottom:none;
+}
+
+.recent-email-card h4{
+
+    color:#0B4D43;
+
+    font-size:15px;
+
+    margin-bottom:6px;
+}
+
+.recent-email-card p{
+
+    color:#777;
+
+    font-size:14px;
+
+    max-width:320px;
+
+    white-space:nowrap;
+
+    overflow:hidden;
+
+    text-overflow:ellipsis;
+}
+
+.empty-state{
+
+    text-align:center;
+
+    color:#888;
+
+    padding:40px 0;
+}
+
+.risk{
+
+    display:inline-flex;
+
+    justify-content:center;
+
+    align-items:center;
+
+    min-width:150px;
+
+    height:38px;
+
+    padding:0 18px;
+
+    border-radius:20px;
+
+    font-size:13px;
+
+    font-weight:600;
+
+    color:white;
+
+    white-space:nowrap;
+
+    text-align:center;
+
+    flex-shrink:0;
+
+}
+
+.Safe{
+    background:#2E7D32;
+}
+
+.LowRisk{
+    background:#D4A017;
+}
+
+.ModeratelySuspicious{
+    background:#E67E22;
+}
+
+.Suspicious{
+    background:#EF6C00;
+}
+
+.HighRisk{
+    background:#C62828;
+}
+
+.Critical{
+    background:#7B1FA2;
+}
