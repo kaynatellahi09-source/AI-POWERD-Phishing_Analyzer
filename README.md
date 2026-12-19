@@ -2,7 +2,7 @@
 
 ## AI-Powered Gmail Phishing Analyzer
 
-SecureInbox AI is a full-stack web application that analyzes Gmail emails and detects potential phishing attempts using **rule-based detection** and **AI-powered analysis**.
+ AI-Powered Gmail Phishing Analyzer is a full-stack web application that analyzes Gmail emails and detects potential phishing attempts using **rule-based detection** and **AI-powered analysis**.
 
 The system fetches emails from Gmail, analyzes their content and metadata, calculates a phishing risk score, and displays the results through an interactive security dashboard.
 
